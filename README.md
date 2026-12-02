@@ -101,13 +101,9 @@ checkpoint.
 
 ## Testing
 
-The game logic in `game.c` doesn't depend on the hardware, so it was also compiled and tested on a PC
-(see [tests/](tests/README.md)):
-
-* 29 scripted playthroughs: every ending and Game Over, both difficulties, all three characters
-* 27 checks that each advertised feature exists and behaves as described
-* About 45 million random key presses with AddressSanitizer and UBSan: no crashes, and every screen ends with a prompt and
-  fits in 100 x 40
+I tested the game by playing through it myself on the board in PuTTY: every ending, every Game Over, both difficulties
+and all three characters. Since `game.c` never talks to the hardware directly, I could also run it on my PC to check the
+game logic before putting it on the board (see [tests/](tests/README.md)).
 
 ## Repository layout
 
