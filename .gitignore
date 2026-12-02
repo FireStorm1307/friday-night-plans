@@ -1,0 +1,22 @@
+# Build output (System Workbench makes these again on every build)
+myUSART2app/Debug/
+myUSART2app/Release/
+*.o
+*.d
+*.su
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+
+# Eclipse workspace files
+.metadata/
+RemoteSystemsTempFiles/
+
+# PC test build output
+tests/libgame.so
+tests/fuzz
+tests/marathon
+tests/*.exe
+__pycache__/
